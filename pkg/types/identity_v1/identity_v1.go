@@ -37,7 +37,7 @@ const (
 	SpecDomainSeparator = "c2sp.org/idleaf-tlog"
 	LeafVersion         = byte(0x01)
 	// ReceiptType values are assigned by c2sp.org/idleaf-tlog, independently of
-	// c2sp.org/signed-note signature types and the PublicKeyCredential_Algorithm enum.
+	// c2sp.org/signed-note signature types. PublicKeyCredential_Algorithm uses the same values.
 	ReceiptTypeNull    = byte(0x00)
 	ReceiptTypeMLDSA44 = byte(0x01)
 	ContextKeyName     = "context"
